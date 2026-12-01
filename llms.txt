@@ -2,7 +2,7 @@
 
 > Trace is a free Android app by Owlify Labs that explains Indian (NSE) and US stocks, mutual funds and your portfolio in plain words. It turns jargon like RSI, Sharpe ratio and expense ratio into direct answers about your money. It is an analysis app, not a broker or investment adviser.
 
-- Website: https://YOUR-DOMAIN/
+- Website: https://tracefinance.in/
 - Download (Google Play, free): https://play.google.com/store/apps/details?id=com.chhekur.trace
 - Instagram: https://www.instagram.com/trace.finance/
 - LinkedIn: https://www.linkedin.com/company/trace-finance/
